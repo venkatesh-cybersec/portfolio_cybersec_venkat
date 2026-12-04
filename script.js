@@ -255,13 +255,8 @@ particlesJS("particles-js", {
 // Contact Form
 // ===============================
 
-const contactForm = document.querySelector(".contact-form");
-
-if (contactForm) {
-    contactForm.addEventListener("submit", function () {
-        contactForm.submit();
-    });
-}
+// Native browser validation and POST submission are handled by FormSubmit.
+// Do not call form.submit() inside a submit handler; it bypasses native validation.
 
 // ===============================
 // Smooth Fade Effect
