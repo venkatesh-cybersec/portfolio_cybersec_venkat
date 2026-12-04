@@ -276,3 +276,11 @@ window.addEventListener("load", () => {
     document.body.style.opacity = "1";
 
 });
+
+/* Lightweight scroll reveal; respects reduced motion */
+(function(){
+const items=document.querySelectorAll('.section-title,.education-card,.skill-card,.project-card,.certificate-card,.achievement-card,.experience-panel');
+if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('motion-visible');observer.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px 45px 0px'});
+items.forEach((el,i)=>{el.classList.add('motion-reveal');el.style.transitionDelay=((i%3)*75)+'ms';observer.observe(el)});
+})();
