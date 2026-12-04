@@ -958,3 +958,19 @@ header{background:rgba(12,7,12,.92);border-bottom:1px solid rgba(255,23,68,.18)}
 @keyframes crimsonFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
 @keyframes crimsonPulse{from{filter:drop-shadow(0 0 4px rgba(255,23,68,.25))}to{filter:drop-shadow(0 0 17px rgba(255,23,68,.65))}}
 @media(prefers-reduced-motion:reduce){.home-image img,.about-image img{animation:none}.project-card img{transition:none}}
+
+/* Mobile and accessibility polish — Dec 2026 */
+html,body{max-width:100%;overflow-x:clip}
+img,svg,video{max-width:100%}
+.project-card,.achievement-card,.contact-container,.contact-info,.contact-form{min-width:0}
+.project-art{aspect-ratio:16/9;height:auto!important;object-fit:cover!important}
+:where(a,button,input,textarea,summary):focus-visible{outline:3px solid #ff7896;outline-offset:3px}
+@media(max-width:600px){
+  .project-art{height:auto!important;aspect-ratio:16/9}
+  .project-card:hover,.achievement-card:hover{transform:none!important}
+  .project-content,.contact-container,.contact-info,.contact-form{max-width:100%;min-width:0}
+  .contact-form input,.contact-form textarea{width:100%;max-width:100%;box-sizing:border-box}
+  .home-content h1{overflow-wrap:anywhere}
+  .btn,.project-link{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
