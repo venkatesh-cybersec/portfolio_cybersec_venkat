@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09070b">
+<meta property="og:title" content="Venkatesh PM | Cybersecurity Portfolio">
+<meta property="og:description" content="Cybersecurity projects, SOC case studies, and hands-on labs.">
 
     <title>Venkatesh.PM | Cybersecurity Portfolio</title>
 
@@ -67,6 +70,7 @@
                 <li><a href="#skills">Skills</a></li>
 
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#case-studies">SOC Cases</a></li>
                 <li><a href="#labs">Security Labs</a></li>
                 <li><a href="#terminal">Terminal</a></li>
                 <li><a href="#experience">Experience</a></li>
@@ -111,10 +115,9 @@
                     Hire Me
                 </a>
 
-                <a href="assets/resume/Venkatesh_P_Resume.pdf"
-                    class="btn btn-outline"
-                    download>
-                    Download Resume
+                <a href="resume.html"
+                    class="btn btn-outline">
+                    View / Save Resume
                 </a>
 
             </div>
@@ -134,7 +137,7 @@
         <div class="home-image" data-aos="fade-left">
 
             <img src="assets/images/venkatesh_crimson_profile.png"
-                alt="Profile Image">
+                alt="Venkatesh PM portrait" decoding="async" fetchpriority="high">
 
         </div>
 
@@ -153,7 +156,7 @@
             <div class="about-image" data-aos="fade-right">
 
                 <img src="assets/images/venkatesh_crimson_profile.png"
-                    alt="About">
+                    alt="Venkatesh PM portrait" loading="lazy" decoding="async">
 
             </div>
 
@@ -411,12 +414,17 @@ form.addEventListener("submit",function(e){e.preventDefault();var command=input.
 })();
 </script>
 </section>
+<section id="case-studies" class="soc-cases" aria-labelledby="soc-title"><style>
+.soc-cases{padding:80px 6%;background:radial-gradient(circle at 80% 0,rgba(255,23,68,.13),transparent 50%),#0b090e;color:#f6f1f5}.soc-cases *{box-sizing:border-box}.soc-cases .soc-wrap{max-width:1150px;margin:auto}.soc-cases h2{font-size:clamp(1.8rem,4vw,2.7rem);color:#fff;margin:10px 0}.soc-cases .soc-kicker{color:#ff6985;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;font-weight:700}.soc-cases .soc-lead{color:#c9bec8;line-height:1.7;margin-bottom:26px}.soc-cases .soc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.soc-cases .soc-card{padding:25px;background:linear-gradient(140deg,#25131e,#141018);border:1px solid rgba(255,68,102,.36);border-radius:16px}.soc-cases .soc-card h3{color:#fff;margin-bottom:15px}.soc-cases .soc-card p{color:#d8cdd6;line-height:1.7;margin:9px 0;font-size:.93rem}.soc-cases .soc-card strong{color:#ff91a8}.soc-cases .soc-card a{color:#ff9fb4;text-decoration:underline}.soc-cases .soc-note{color:#b7a9b5;font-size:.84rem;margin-top:20px}.project-details{margin-top:14px;border-top:1px solid rgba(255,69,105,.24);padding-top:13px}.project-details summary{cursor:pointer;color:#ff7995;font-weight:600}.project-details p{margin:10px 0;line-height:1.6}.cert-proof{font-size:.78rem;opacity:.8;line-height:1.5}@media(max-width:700px){.soc-cases{padding:60px 5%}.soc-cases .soc-grid{grid-template-columns:1fr}.soc-cases .soc-card{padding:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+</style><div class="soc-wrap"><p class="soc-kicker">Blue Team / SOC Analyst Practice</p><h2 id="soc-title">Security Analysis Case Studies</h2><p class="soc-lead">Investigation methods based on documented training labs. These are learning exercises, not production incident claims.</p><div class="soc-grid">
+<article class="soc-card"><h3>Wireshark: Unencrypted HTTP Review</h3><p><strong>Scenario:</strong> Inspect a controlled packet capture for plaintext HTTP communication.</p><p><strong>Method:</strong> Apply HTTP, DNS and TCP filters; inspect requests and TCP handshake.</p><p><strong>Security lesson:</strong> HTTP can expose data in transit. Prefer HTTPS/TLS and avoid sending sensitive data unencrypted.</p><p><strong>Evidence:</strong> <a href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer">OIBSIP Wireshark lab</a></p></article>
+<article class="soc-card"><h3>UFW: Firewall Rule Validation</h3><p><strong>Scenario:</strong> Evaluate allowed and denied inbound services on a Linux lab host.</p><p><strong>Method:</strong> Configure UFW rules and inspect firewall status to check intended controls.</p><p><strong>Security lesson:</strong> Limit unnecessary network exposure and verify rule changes do not block required access.</p><p><strong>Evidence:</strong> <a href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer">OIBSIP UFW lab</a></p></article></div><p class="soc-note">No fabricated incidents, alerts, IP addresses or findings are presented.</p></div></section>
 <section id="projects">
   <div class="section-title" data-aos="fade-up"><h2>Selected Projects</h2><p>Development and hands-on cybersecurity work</p></div>
   <div class="project-container">
-    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/a_cinematic_high_contrast_cyber_red_black_banner.png" alt="Cybersecurity Portfolio Website project thumbnail" loading="lazy"><div class="project-content"><span class="eyebrow">WEB DEVELOPMENT</span><h3>Cybersecurity Portfolio Website</h3><p>Responsive personal website built to showcase skills, project work and professional experience.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/venkatesh-cybersec/portfolio_cybersec_venkat" target="_blank" rel="noopener noreferrer">View source ↗</a></div></article>
-    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/security-red.svg" alt="Cybersecurity themed project illustration" loading="lazy"><div class="project-content"><span class="eyebrow">SECURITY OPERATIONS</span><h3>OIBSIP Cybersecurity Practical Tasks</h3><p>Completed internship work covering Nmap network discovery, UFW firewall configuration, Nikto vulnerability scanning and Wireshark packet analysis.</p><div class="project-tech"><span>Nmap</span><span>UFW</span><span>Nikto</span><span>Wireshark</span></div><a class="project-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer">Explore internship work ↗</a></div></article>
-    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/lab-red.svg" alt="Cybersecurity themed project illustration" loading="lazy"><div class="project-content"><span class="eyebrow">SECURITY LAB</span><h3>DVWA &amp; Metasploitable Lab</h3><p>Authorized practice environment for understanding web vulnerabilities, network services and traffic analysis.</p><div class="project-tech"><span>Kali Linux</span><span>DVWA</span><span>VirtualBox</span></div></div></article>
+    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/a_cinematic_high_contrast_cyber_red_black_banner.png" alt="Cybersecurity Portfolio Website project thumbnail" loading="lazy"><div class="project-content"><span class="eyebrow">WEB DEVELOPMENT</span><h3>Cybersecurity Portfolio Website</h3><p>Responsive personal website built to showcase skills, project work and professional experience.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/venkatesh-cybersec/portfolio_cybersec_venkat" target="_blank" rel="noopener noreferrer">View source ↗</a><details class="project-details"><summary>Project details</summary><p>HTML, CSS and JavaScript portfolio featuring responsive cybersecurity skills, lab cards, an interactive terminal and GitHub Pages hosting. View source and commit history above.</p></details></div></article>
+    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/security-red.svg" alt="Cybersecurity themed project illustration" loading="lazy"><div class="project-content"><span class="eyebrow">SECURITY OPERATIONS</span><h3>OIBSIP Cybersecurity Practical Tasks</h3><p>Completed internship work covering Nmap network discovery, UFW firewall configuration, Nikto vulnerability scanning and Wireshark packet analysis.</p><div class="project-tech"><span>Nmap</span><span>UFW</span><span>Nikto</span><span>Wireshark</span></div><a class="project-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer">Explore internship work ↗</a><details class="project-details"><summary>Evidence &amp; methodology</summary><p>Hands-on Nmap, Wireshark, Nikto and UFW labs with task documentation and available screenshots in the linked repository.</p></details></div></article>
+    <article class="project-card" data-aos="fade-up"><img class="project-art" src="assets/images/lab-red.svg" alt="Cybersecurity themed project illustration" loading="lazy"><div class="project-content"><span class="eyebrow">SECURITY LAB</span><h3>DVWA &amp; Metasploitable Lab</h3><p>Authorized practice environment for understanding web vulnerabilities, network services and traffic analysis.</p><div class="project-tech"><span>Kali Linux</span><span>DVWA</span><span>VirtualBox</span></div><details class="project-details"><summary>Lab details</summary><p>Isolated training environment for web security, networking and vulnerability testing. No public repository is claimed for this lab.</p></details></div></article>
   </div>
 </section>
 <section id="experience">
@@ -434,21 +442,24 @@ form.addEventListener("submit",function(e){e.preventDefault();var command=input.
     <div class="certificate-container">
 
         <div class="certificate-card" data-aos="zoom-in">
-            <img src="assets/images/certificate1.jpg" alt="Certificate">
+            <img src="assets/images/certificate1.jpg" alt="Certificate preview" loading="lazy" decoding="async">
             <h3>Python Programming</h3>
             <p>Certification focused on Python fundamentals, logic building, and practical coding skills.</p>
+            <p class="cert-proof">Certificate preview shown. Issuer and public verification link have not been confirmed.</p>
         </div>
 
         <div class="certificate-card" data-aos="zoom-in">
-            <img src="assets/images/certificate2.jpg" alt="Certificate">
+            <img src="assets/images/certificate2.jpg" alt="Certificate preview" loading="lazy" decoding="async">
             <h3>Cybersecurity Fundamentals</h3>
             <p>Certification covering core cybersecurity principles, data protection, network security, and awareness of digital threats.</p>
+            <p class="cert-proof">Certificate preview shown. Issuer and public verification link have not been confirmed.</p>
         </div>
 
         <div class="certificate-card" data-aos="zoom-in">
-            <img src="assets/images/certificate3.jpg" alt="Certificate">
+            <img src="assets/images/certificate3.jpg" alt="Certificate preview" loading="lazy" decoding="async">
             <h3>Ethical Hacking Fundamentals</h3>
             <p>Certification covering ethical hacking concepts, vulnerability assessment, and responsible security testing.</p>
+            <p class="cert-proof">Certificate preview shown. Issuer and public verification link have not been confirmed.</p>
         </div>
 
     </div>
