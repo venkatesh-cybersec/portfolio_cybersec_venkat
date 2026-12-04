@@ -68,6 +68,7 @@
 
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#labs">Security Labs</a></li>
+                <li><a href="#terminal">Terminal</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#achievements">Achievements</a></li>
@@ -359,6 +360,57 @@ TCP three-way handshake</div><span class="lab-label">Objective</span><p>Capture 
 </div>
 <p class="lab-note">Terminal snippets illustrate lab commands, not claimed scan findings. Detailed evidence and screenshots can be reviewed in the linked project repository.</p>
 </div></section>
+<section id="terminal" class="cyber-terminal-section" aria-labelledby="cyber-terminal-title">
+<style>
+.cyber-terminal-section{background:radial-gradient(circle at 85% 5%,rgba(255,23,68,.14),transparent 48%),#09080d;padding:85px 6%;color:#f5eff3}
+.cyber-terminal-section *{box-sizing:border-box}
+.cyber-terminal-section .ct-wrap{max-width:1000px;margin:auto}
+.cyber-terminal-section .ct-kicker{font-size:.8rem;letter-spacing:.2em;color:#ff718d;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+.cyber-terminal-section h2{color:white;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:12px}
+.cyber-terminal-section .ct-intro{color:#c3b8c2;line-height:1.7;margin-bottom:25px}
+.cyber-terminal-section .ct-window{border:1px solid rgba(255,69,105,.55);border-radius:16px;overflow:hidden;background:#0c1016;box-shadow:0 20px 65px rgba(255,23,68,.12)}
+.cyber-terminal-section .ct-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;background:#24131d;border-bottom:1px solid rgba(255,69,105,.35);font-size:.85rem;color:#e4dce1}
+.cyber-terminal-section .ct-dots{display:flex;gap:7px}.cyber-terminal-section .ct-dots span{height:10px;width:10px;border-radius:50%;background:#ff4569}.cyber-terminal-section .ct-dots span:nth-child(2){background:#f2bc53}.cyber-terminal-section .ct-dots span:nth-child(3){background:#58c68e}
+.cyber-terminal-section .ct-output{min-height:230px;max-height:390px;overflow:auto;padding:22px 20px 10px;font: .9rem/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#cce4d8}
+.cyber-terminal-section .ct-output .ct-prompt{color:#ff708b}.cyber-terminal-section .ct-output .ct-command{color:#f9f3f6}.cyber-terminal-section .ct-output a{color:#ff9aac;text-decoration:underline}
+.cyber-terminal-section .ct-entry{display:flex;align-items:center;gap:10px;padding:12px 20px 20px;color:#ff708b;font: .9rem ui-monospace,Consolas,monospace}
+.cyber-terminal-section .ct-entry input{flex:1;min-width:0;background:transparent;border:0!important;outline:0;color:#fff;font:inherit;box-shadow:none!important}
+.cyber-terminal-section .ct-entry input:focus-visible{outline:2px solid #ff4569!important;outline-offset:5px}
+.cyber-terminal-section .ct-entry button{background:#e72851;border:0;border-radius:7px;color:#fff;padding:9px 14px;cursor:pointer;font:600 .85rem inherit}
+.cyber-terminal-section .ct-entry button:hover{background:#ff4569}
+.cyber-terminal-section .ct-hint{color:#b5a8b3;font-size:.83rem;margin-top:15px;line-height:1.6}
+@media(max-width:600px){.cyber-terminal-section{padding:60px 5%}.cyber-terminal-section .ct-output{padding:15px 13px;min-height:250px;font-size:.79rem}.cyber-terminal-section .ct-entry{padding:10px 13px 18px;font-size:.8rem}.cyber-terminal-section .ct-bar{font-size:.75rem}}
+</style>
+<div class="ct-wrap">
+<p class="ct-kicker"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Interactive Portfolio Console</p>
+<h2 id="cyber-terminal-title">Cybersecurity Terminal</h2>
+<p class="ct-intro">Explore my cybersecurity background, skills, projects and labs with simple commands.</p>
+<div class="ct-window" role="region" aria-label="Interactive portfolio terminal">
+<div class="ct-bar"><div class="ct-dots" aria-hidden="true"><span></span><span></span><span></span></div><span><i class="fa-solid fa-terminal" aria-hidden="true"></i> venkatesh@cybersec:~</span><span>PORTFOLIO / SAFE MODE</span></div>
+<div id="ct-output" class="ct-output" role="log" aria-live="polite" aria-relevant="additions text"><div>Welcome to Venkatesh PM's Cybersecurity Terminal.</div><div>Type <span class="ct-prompt">help</span> to see available commands.</div></div>
+<form id="ct-form" class="ct-entry" autocomplete="off"><label for="ct-input">~ $</label><input id="ct-input" name="command" aria-label="Terminal command" placeholder="Type help..." maxlength="80" spellcheck="false" autocapitalize="off" autocomplete="off"><button type="submit">Run ↵</button></form>
+</div>
+<p class="ct-hint">Supported commands: help, about, skills, projects, labs, contact, github, clear. This is a portfolio simulation; it does not run operating-system commands.</p>
+</div>
+<script>
+(function(){
+"use strict";
+var form=document.getElementById("ct-form"),input=document.getElementById("ct-input"),output=document.getElementById("ct-output");
+if(!form||!input||!output)return;
+var responses={
+help:"Commands: help | about | skills | projects | labs | contact | github | clear",
+about:"Venkatesh PM — BE Computer Science student and Cybersecurity Analyst aspirant. Interested in security operations, Linux and Python.",
+skills:"Nmap, Wireshark, Nikto, UFW, Burp Suite, Kali Linux, Networking, Python, Flask, HTML, CSS, JavaScript, SQL.",
+projects:"Cybersecurity Portfolio Website; OIBSIP Cybersecurity Practical Tasks; DVWA & Metasploitable practice lab. Visit the Projects section for details.",
+labs:"Nmap network scanning | Wireshark packet analysis | Nikto web scanning | UFW firewall configuration. Visit Security Labs above.",
+contact:"Find contact information and social links in the Contact section.",
+github:"GitHub profile: https://github.com/venkatesh-cybersec"
+};
+function line(value,className){var el=document.createElement("div");if(className)el.className=className;el.textContent=value;output.appendChild(el);output.scrollTop=output.scrollHeight;}
+form.addEventListener("submit",function(e){e.preventDefault();var command=input.value.trim().toLowerCase();input.value="";if(!command)return;if(command==="clear"){output.replaceChildren();return;}line("venkatesh@cybersec:~$ "+command,"ct-command");line(Object.prototype.hasOwnProperty.call(responses,command)?responses[command]:"Unknown command. Type help for available commands.");input.focus();});
+})();
+</script>
+</section>
 <section id="projects">
   <div class="section-title" data-aos="fade-up"><h2>Selected Projects</h2><p>Development and hands-on cybersecurity work</p></div>
   <div class="project-container">
