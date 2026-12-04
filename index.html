@@ -276,96 +276,41 @@
 
 <!-- ================= SKILLS ================= -->
 
-<section id="skills">
-
-    <div class="section-title" data-aos="fade-up">
-        <h2>Technical Skills</h2>
+<section id="skills" class="command-skills" aria-labelledby="command-skills-heading">
+    <style>
+      .command-skills{position:relative;overflow:hidden;padding:85px 7%;background:radial-gradient(ellipse at 75% 0%,rgba(255,23,68,.12),transparent 52%),#09080d;color:#f8f5f7}
+      .command-skills::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,42,79,.15) 1px,transparent 1px),linear-gradient(90deg,rgba(255,42,79,.15) 1px,transparent 1px);background-size:44px 44px}
+      .command-skills .command-inner{position:relative;max-width:1200px;margin:auto}
+      .command-skills .command-eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:#ff5877;font-weight:700;margin-bottom:12px}
+      .command-skills h2{font-size:clamp(1.8rem,4vw,3rem);color:#fff;margin-bottom:12px}
+      .command-skills .command-intro{color:#bfb5bf;max-width:720px;line-height:1.75;margin-bottom:32px}
+      .command-skills .command-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+      .command-skills .command-card{background:linear-gradient(150deg,rgba(42,22,34,.96),rgba(16,14,22,.97));border:1px solid rgba(255,55,92,.32);border-radius:18px;padding:25px;min-width:0;transition:transform .25s,border-color .25s,box-shadow .25s}
+      .command-skills .command-card:hover,.command-skills .command-card:focus-within{transform:translateY(-5px);border-color:#ff4569;box-shadow:0 15px 35px rgba(255,23,68,.15)}
+      .command-skills .command-card i{font-size:1.65rem;color:#ff4569;margin-bottom:20px;display:block}
+      .command-skills .command-card h3{color:#fff;font-size:1.22rem;margin-bottom:9px}
+      .command-skills .command-card p{color:#bfb5bf;font-size:.9rem;line-height:1.65;margin-bottom:17px}
+      .command-skills .command-tag{display:inline-block;color:#ff8da2;border:1px solid rgba(255,69,105,.45);border-radius:100px;padding:6px 12px;font-size:.75rem}
+      .command-skills .command-footer{margin-top:26px;padding:18px 22px;border:1px solid rgba(255,69,105,.24);border-radius:14px;background:rgba(255,69,105,.05);color:#cfc6ce;line-height:1.7}
+      .command-skills .command-footer strong{color:#fff}
+      @media(max-width:900px){.command-skills .command-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:600px){.command-skills{padding:65px 6%}.command-skills .command-grid{grid-template-columns:1fr}.command-skills .command-card{padding:22px}}
+      @media(prefers-reduced-motion:reduce){.command-skills .command-card{transition:none}.command-skills .command-card:hover{transform:none}}
+    </style>
+    <div class="command-inner">
+      <p class="command-eyebrow"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Security operations / hands-on skills</p>
+      <h2 id="command-skills-heading">Cybersecurity Command Center</h2>
+      <p class="command-intro">Practical tools and defensive security fundamentals explored through cybersecurity labs and projects.</p>
+      <div class="command-grid">
+        <article class="command-card" data-aos="fade-up"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i><h3>Nmap</h3><p>Network discovery, port scanning and service enumeration.</p><span class="command-tag">Network Reconnaissance</span></article>
+        <article class="command-card" data-aos="fade-up"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><h3>Wireshark</h3><p>Packet inspection, protocol filtering and TCP traffic analysis.</p><span class="command-tag">Traffic Analysis</span></article>
+        <article class="command-card" data-aos="fade-up"><i class="fa-solid fa-bug" aria-hidden="true"></i><h3>Burp Suite</h3><p>Exploring web application requests and security testing workflows.</p><span class="command-tag">Web Application Security</span></article>
+        <article class="command-card" data-aos="fade-up"><i class="fa-brands fa-linux" aria-hidden="true"></i><h3>Linux Hardening</h3><p>Linux administration, firewall configuration and access controls.</p><span class="command-tag">System Security</span></article>
+        <article class="command-card" data-aos="fade-up"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>SQLi Defense</h3><p>Understanding injection risks and preventing them with parameterized queries.</p><span class="command-tag">Secure Development</span></article>
+        <article class="command-card" data-aos="fade-up"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><h3>Networking Basics</h3><p>TCP/IP, ports, routing concepts and practical network troubleshooting.</p><span class="command-tag">Core Networking</span></article>
+      </div>
+      <div class="command-footer"><strong><i class="fa-solid fa-flask" aria-hidden="true"></i> Hands-on learning:</strong> OIBSIP cybersecurity labs, including Nmap, UFW, Nikto and Wireshark. <span>Additional development skills: Python, Flask, HTML, CSS, JavaScript, MySQL and SQLite.</span></div>
     </div>
-
-    <div class="skills-container">
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-brands fa-python"></i>
-            <h3>Python</h3>
-
-            <div class="progress">
-                <div class="progress-bar python">85%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-brands fa-html5"></i>
-            <h3>HTML</h3>
-
-            <div class="progress">
-                <div class="progress-bar html">80%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-brands fa-css3-alt"></i>
-            <h3>CSS</h3>
-
-            <div class="progress">
-                <div class="progress-bar css">75%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-brands fa-js"></i>
-            <h3>JavaScript</h3>
-
-            <div class="progress">
-                <div class="progress-bar js">70%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-solid fa-server"></i>
-            <h3>Flask</h3>
-
-            <div class="progress">
-                <div class="progress-bar flask">65%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-solid fa-database"></i>
-            <h3>MySQL / SQLite</h3>
-
-            <div class="progress">
-                <div class="progress-bar sql">60%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-brands fa-linux"></i>
-            <h3>Linux (Kali)</h3>
-
-            <div class="progress">
-                <div class="progress-bar linux">72%</div>
-            </div>
-
-        </div>
-
-        <div class="skill-card" data-aos="zoom-in">
-            <i class="fa-solid fa-shield-halved"></i>
-            <h3>Cybersecurity</h3>
-
-            <div class="progress">
-                <div class="progress-bar cyber">82%</div>
-            </div>
-
-        </div>
-
-    </div>
-
 </section>
 
 <!-- ================= PROJECTS ================= -->
