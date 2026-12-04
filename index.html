@@ -67,6 +67,7 @@
                 <li><a href="#skills">Skills</a></li>
 
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#labs">Security Labs</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#achievements">Achievements</a></li>
@@ -315,6 +316,49 @@
 
 <!-- ================= PROJECTS ================= -->
 
+<!-- Cybersecurity Lab Showcase: evidence-based descriptions, no fabricated results -->
+<section id="labs" class="lab-showcase" aria-labelledby="lab-showcase-title">
+<style>
+.lab-showcase{position:relative;padding:85px 6%;background:radial-gradient(ellipse at top right,rgba(255,23,68,.12),transparent 55%),#0b080e;color:#f8f5f7}
+.lab-showcase *{box-sizing:border-box}
+.lab-showcase .lab-wrap{max-width:1200px;margin:0 auto}
+.lab-showcase .lab-kicker{color:#ff6984;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.lab-showcase h2{color:#fff;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:10px}
+.lab-showcase .lab-lead{color:#c5b9c3;margin-bottom:32px;line-height:1.7}
+.lab-showcase .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.lab-showcase .lab-card{background:linear-gradient(145deg,#231019,#100d14);border:1px solid rgba(255,61,95,.38);border-radius:18px;padding:26px;min-width:0;transition:transform .2s,border-color .2s,box-shadow .2s}
+.lab-showcase .lab-card:hover,.lab-showcase .lab-card:focus-within{transform:translateY(-4px);border-color:#ff4569;box-shadow:0 12px 32px rgba(255,23,68,.15)}
+.lab-showcase .lab-card-head{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.lab-showcase .lab-card-head i{font-size:1.6rem;color:#ff4569}
+.lab-showcase .lab-card h3{font-size:1.22rem;color:#fff;margin:0}
+.lab-showcase .lab-label{display:block;color:#ff8da3;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin:14px 0 5px;font-weight:700}
+.lab-showcase .lab-card p{color:#d4cbd2;line-height:1.65;font-size:.92rem;margin:0}
+.lab-showcase .lab-terminal{background:#080c12;border:1px solid #34303b;border-radius:10px;padding:15px;margin:15px 0;overflow:auto;font: .84rem/1.65 monospace;color:#d4e7e2;white-space:pre-wrap;overflow-wrap:anywhere}
+.lab-showcase .lab-terminal .prompt{color:#ff6582}
+.lab-showcase .lab-link{display:inline-flex;align-items:center;gap:8px;color:#fff!important;border:1px solid #ff4569;border-radius:8px;padding:9px 13px;margin-top:20px;text-decoration:none!important;font-weight:600;font-size:.85rem}
+.lab-showcase .lab-link:hover,.lab-showcase .lab-link:focus-visible{background:#d91e46}
+.lab-showcase .lab-note{margin-top:22px;color:#a99fa9;font-size:.85rem;line-height:1.7}
+@media(max-width:760px){.lab-showcase{padding:60px 5%}.lab-showcase .lab-grid{grid-template-columns:1fr}.lab-showcase .lab-card{padding:20px}}
+@media(prefers-reduced-motion:reduce){.lab-showcase .lab-card{transition:none}.lab-showcase .lab-card:hover{transform:none}}
+</style>
+<div class="lab-wrap">
+<p class="lab-kicker"><i class="fa-solid fa-flask" aria-hidden="true"></i> Security Lab Operations</p>
+<h2 id="lab-showcase-title">Cybersecurity Lab Showcase</h2>
+<p class="lab-lead">Hands-on security practice from the OIBSIP cybersecurity internship, focused on tools, methods and defensive learning.</p>
+<div class="lab-grid">
+<article class="lab-card" data-aos="fade-up"><div class="lab-card-head"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i><h3>Nmap — Network Scanning</h3></div><div class="lab-terminal"><span class="prompt">$</span> nmap -sV 127.0.0.1
+<span class="prompt">$</span> nmap -O 127.0.0.1</div><span class="lab-label">Objective</span><p>Discover reachable services, identify open ports and practice service/OS detection in an authorized lab.</p><span class="lab-label">Lab work</span><p>Basic scan, service version scan and OS detection with documented screenshots.</p><a class="lab-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Explore OIBSIP repository</a></article>
+<article class="lab-card" data-aos="fade-up"><div class="lab-card-head"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><h3>Wireshark — Packet Analysis</h3></div><div class="lab-terminal"><span class="prompt">Display filters</span>
+http  |  dns  |  tcp
+TCP three-way handshake</div><span class="lab-label">Objective</span><p>Capture and inspect packets to understand network protocols and traffic behavior.</p><span class="lab-label">Lab work</span><p>HTTP, DNS and TCP filters, handshake analysis and examination of unencrypted HTTP traffic.</p><a class="lab-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Explore OIBSIP repository</a></article>
+<article class="lab-card" data-aos="fade-up"><div class="lab-card-head"><i class="fa-solid fa-bug" aria-hidden="true"></i><h3>Nikto — Web Vulnerability Scanning</h3></div><div class="lab-terminal"><span class="prompt">$</span> nikto -h http://127.0.0.1
+# Authorized local lab target</div><span class="lab-label">Objective</span><p>Assess a lab web server for common security misconfigurations and potential vulnerabilities.</p><span class="lab-label">Lab work</span><p>Run and document scans, categorize observations and propose remediation steps.</p><a class="lab-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Explore OIBSIP repository</a></article>
+<article class="lab-card" data-aos="fade-up"><div class="lab-card-head"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>UFW — Firewall Configuration</h3></div><div class="lab-terminal"><span class="prompt">$</span> sudo ufw allow ssh
+<span class="prompt">$</span> sudo ufw deny http
+<span class="prompt">$</span> sudo ufw status verbose</div><span class="lab-label">Objective</span><p>Configure and inspect Linux firewall rules to control inbound traffic.</p><span class="lab-label">Lab work</span><p>Practice allow/deny rules, check firewall status and document configuration steps.</p><a class="lab-link" href="https://github.com/venkatesh-cybersec/OIBSIP" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Explore OIBSIP repository</a></article>
+</div>
+<p class="lab-note">Terminal snippets illustrate lab commands, not claimed scan findings. Detailed evidence and screenshots can be reviewed in the linked project repository.</p>
+</div></section>
 <section id="projects">
   <div class="section-title" data-aos="fade-up"><h2>Selected Projects</h2><p>Development and hands-on cybersecurity work</p></div>
   <div class="project-container">
