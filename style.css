@@ -935,3 +935,26 @@ header{background:rgba(12,7,12,.9)!important}
 @keyframes cyberFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
 @keyframes cyberPulse{from{opacity:.35}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.home-image img,#home:before{animation:none!important}.project-card,.achievement-card{transition:none!important}}
+
+/* Crimson Black Portfolio Theme — deployment override */
+:root{--crimson:#ff1744;--crimson-bright:#ff4569;--night:#09070b;--panel:#171017}
+body,#loader{background:var(--night)}
+header{background:rgba(12,7,12,.92);border-bottom:1px solid rgba(255,23,68,.18)}
+::-webkit-scrollbar-track{background:var(--night)}
+::-webkit-scrollbar-thumb{background:var(--crimson)}
+#navbar ul li a:hover,.loader-text,.home-content h1,.section-title h2,.about-content h3,.about-info span,.education-card i,.education-card h4,.education-card span,.skill-card i,.project-content h3,.social-icons a{color:var(--crimson)!important}
+.home-image img,.about-image img{border-color:var(--crimson)!important;box-shadow:0 0 25px rgba(255,23,68,.35),0 0 65px rgba(255,23,68,.15);animation:crimsonFloat 5s ease-in-out infinite,crimsonPulse 3s ease-in-out infinite alternate}
+.btn,.project-tech span,.progress-bar{background:var(--crimson)!important;color:#fff!important}
+.btn-outline{background:transparent!important;border-color:var(--crimson)!important;color:var(--crimson)!important}
+.btn-outline:hover{background:var(--crimson)!important;color:#fff!important}
+.social-icons a:hover{background:var(--crimson)!important;color:white!important}
+.education-card,.skill-card,.project-card,.about-info div,.social-icons a{background:var(--panel)}
+.about-info div{border-left-color:var(--crimson)}
+.education-card:hover,.project-card:hover{box-shadow:0 12px 40px rgba(255,23,68,.25)!important}
+.project-card{border:1px solid rgba(255,23,68,.16)}
+.project-card img{background:#10090f}
+.project-card:hover img{transform:scale(1.045)}
+.project-card img{transition:transform .5s ease}
+@keyframes crimsonFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes crimsonPulse{from{filter:drop-shadow(0 0 4px rgba(255,23,68,.25))}to{filter:drop-shadow(0 0 17px rgba(255,23,68,.65))}}
+@media(prefers-reduced-motion:reduce){.home-image img,.about-image img{animation:none}.project-card img{transition:none}}
