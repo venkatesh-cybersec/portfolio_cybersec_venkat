@@ -491,10 +491,12 @@
 
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 
             <input type="text" name="name" placeholder="Your Name" required>
 
-            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
 
             <input type="text" name="subject" placeholder="Subject" required>
 
@@ -503,6 +505,7 @@
             <button type="submit" class="btn">
                 Send Message
             </button>
+            <p class="form-note">Your message will be sent securely through FormSubmit. The first submission may require email activation.</p>
 
         </form>
 
