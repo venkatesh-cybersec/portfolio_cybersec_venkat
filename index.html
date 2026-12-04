@@ -30,6 +30,14 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+<!-- Subtle animated profile portrait; keeps original image and honors reduced motion -->
+<style>
+img[src="assets/images/venkatesh_crimson_profile.png"]{animation:cyberPortraitFloat 5.5s ease-in-out infinite,cyberPortraitGlow 4s ease-in-out infinite;will-change:transform;transform-origin:center center}
+@keyframes cyberPortraitFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes cyberPortraitGlow{0%,100%{filter:drop-shadow(0 0 9px rgba(220,20,60,.3))}50%{filter:drop-shadow(0 0 22px rgba(255,35,75,.65))}}
+@media(prefers-reduced-motion:reduce){img[src="assets/images/venkatesh_crimson_profile.png"]{animation:none!important;will-change:auto}}
+</style>
 </head>
 
 <body>
